@@ -7,3 +7,6 @@ marketing/out/
 
 # fisc agentes
 .fisc/
+
+# Grafo local de graphify
+graphify-out/
